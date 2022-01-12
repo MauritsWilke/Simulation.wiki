@@ -1,4 +1,3 @@
-# The Simulation
 The simulation is a canvas that renders everything that is happening in the simulation.\
 The borders of the simulation are infinite, meaning that they wrap around causing animals to “teleport” to the other side.
 

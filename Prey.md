@@ -1,0 +1,1 @@
+Prey extends from base blob.
